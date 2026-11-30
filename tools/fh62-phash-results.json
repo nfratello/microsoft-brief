@@ -1,0 +1,170 @@
+[
+ {
+  "file": "th-all-industries-004.jpg",
+  "status": "PASS",
+  "bestDist": 13,
+  "against": "th-defense-003.jpg"
+ },
+ {
+  "file": "th-defense-004.jpg",
+  "status": "PASS",
+  "bestDist": 15,
+  "against": "em-telecom-media-hero-003.jpg"
+ },
+ {
+  "file": "th-energy-004.jpg",
+  "status": "PASS",
+  "bestDist": 13,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "th-executive-003.jpg",
+  "status": "PASS",
+  "bestDist": 10,
+  "against": "th-state-local-edu-ignite.jpg"
+ },
+ {
+  "file": "th-federal-004.jpg",
+  "status": "PASS",
+  "bestDist": 8,
+  "against": "th-state-local-edu-ignite.jpg"
+ },
+ {
+  "file": "th-financial-services-004.jpg",
+  "status": "PASS",
+  "bestDist": 8,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "th-healthcare-004.jpg",
+  "status": "PASS",
+  "bestDist": 10,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "th-high-tech-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "em-telecom-media-hero.jpg"
+ },
+ {
+  "file": "th-hospitality-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "em-all-industries-hero-003.jpg"
+ },
+ {
+  "file": "th-manufacturing-004.jpg",
+  "status": "PASS",
+  "bestDist": 13,
+  "against": "th-state-local-edu-ignite.jpg"
+ },
+ {
+  "file": "th-professional-services-004.jpg",
+  "status": "PASS",
+  "bestDist": 12,
+  "against": "em-all-industries-hero-003.jpg"
+ },
+ {
+  "file": "th-retail-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "th-defense-003.jpg"
+ },
+ {
+  "file": "th-state-local-edu-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "th-telecom-media-004.jpg",
+  "status": "PASS",
+  "bestDist": 12,
+  "against": "em-retail-hero.jpg"
+ },
+ {
+  "file": "em-all-industries-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 10,
+  "against": "em-executive-hero.jpg"
+ },
+ {
+  "file": "em-defense-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 13,
+  "against": "em-healthcare-hero.jpg"
+ },
+ {
+  "file": "em-energy-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 9,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "em-executive-hero-003.jpg",
+  "status": "PASS",
+  "bestDist": 9,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "em-federal-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 9,
+  "against": "em-all-industries-hero.jpg"
+ },
+ {
+  "file": "em-financial-services-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 10,
+  "against": "em-executive-hero.jpg"
+ },
+ {
+  "file": "em-healthcare-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 14,
+  "against": "em-energy-hero-003.jpg"
+ },
+ {
+  "file": "em-high-tech-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 10,
+  "against": "em-energy-hero-003.jpg"
+ },
+ {
+  "file": "em-hospitality-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "th-all-industries-003.jpg"
+ },
+ {
+  "file": "em-manufacturing-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 15,
+  "against": "th-federal-ignite.jpg"
+ },
+ {
+  "file": "em-professional-services-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 12,
+  "against": "em-all-industries-hero-003.jpg"
+ },
+ {
+  "file": "em-retail-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 14,
+  "against": "th-energy-002.jpg"
+ },
+ {
+  "file": "em-state-local-edu-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "em-all-industries-hero-003.jpg"
+ },
+ {
+  "file": "em-telecom-media-hero-004.jpg",
+  "status": "PASS",
+  "bestDist": 11,
+  "against": "th-energy-002.jpg"
+ }
+]

@@ -387,18 +387,26 @@ function regenerateBriefLatest(newest, issues) {
   const nonExecIssues = issues.filter(i => !i.exec);
   const allDates = [...new Set(nonExecIssues.map(i => i.date))].sort().reverse();
   const globalNewestDate = allDates[0];
-  const allIssue = newest['All Industries'];
-  const hasAllAtNewest = allIssue && allIssue.date === globalNewestDate;
 
-  let next, mode;
-  if (hasAllAtNewest) {
-    next = rebuildBriefLatestIframeMode(allIssue, oldHtml);
-    mode = 'all-industries-issue';
-  } else {
-    const thisWeek = nonExecIssues.filter(i => i.date === globalNewestDate);
-    next = rebuildBriefLatestChooseEdition(thisWeek, oldHtml);
-    mode = 'choose-your-edition-fallback';
-  }
+  // FH62 root-cause fix: rebuildBriefLatestIframeMode() assumes brief/latest/
+  // index.html is already in its own iframe-mode shape (an `<p>Nov d...</p>`
+  // line with no class, an iframe `src="../../preview/all.html"`), but the
+  // page committed to the repo has always actually been in the "choose your
+  // edition" (Option A list + preview pane) shape since P45 — confirmed by
+  // checking every prior commit that touched this file (684c151 onward).
+  // That made the `hasAllAtNewest` branch a dead code path: its two .replace()
+  // calls silently no-op (no match), so only <title>/og: meta got patched and
+  // the old eyebrow "Week of ..." text was left stale. This was invisible in
+  // FH53/FH56 only because the stale text happened to still read the correct
+  // week by coincidence. Newly surfaced by this publish (Dec 1 issue needs
+  // "Week of November 30, 2026", was stuck on "Week of November 23, 2026").
+  // Root-caused by always building the real, live, previously-tested
+  // ChooseEdition template (which already includes the All Industries issue
+  // as one of its rows/previews when present) instead of ever branching into
+  // the non-functional iframe-mode path.
+  const thisWeek = nonExecIssues.filter(i => i.date === globalNewestDate);
+  const next = rebuildBriefLatestChooseEdition(thisWeek, oldHtml);
+  const mode = 'choose-your-edition';
   const changed = next !== oldHtml;
   if (changed) fs.writeFileSync(briefLatestPath, next, 'utf-8');
   return { mode, changed, date: globalNewestDate };

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "1d2f58adb9",
+  "article": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/copilot/blog/wp-content/uploads/sites/2/2026/11/Copilot-Blog-Header_Hero-Blog_Ignite-FY27_social-resize.png",
+  "bytes": 338768
+ },
+ {
+  "id": "138f6789a5",
+  "article": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+  "status": "USED",
+  "ogImage": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2026/11/whats-new-in-foundry-nov-2026.webp",
+  "bytes": 36660
+ },
+ {
+  "id": "2bc53ab48f",
+  "article": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/Gartner-MQ-for-Email-Security-4-scaled.jpg",
+  "bytes": 401351
+ },
+ {
+  "id": "ac9779d43a",
+  "article": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/18/turn-ai-ambition-into-real-business-value-with-power-platform/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/power-platform/blog/wp-content/uploads/2026/11/Power-Platform_link-prev.jpg",
+  "bytes": 506233
+ },
+ {
+  "id": "c9245829b0",
+  "article": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970",
+  "status": "USED",
+  "ogImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc0OTcwLUdMYmMweA?revision=7",
+  "bytes": 1580344
+ },
+ {
+  "id": "eb7059cd21",
+  "article": "https://devblogs.microsoft.com/microsoft365dev/copilot-ux-components-now-available-in-cowork-with-plugins-spfx-roadmap-update-for-november-2026/",
+  "status": "USED",
+  "ogImage": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2026/11/spfx-nov-roadmap-blog-post.webp",
+  "bytes": 86298
+ },
+ {
+  "id": "266238aa4c",
+  "article": "https://techcommunity.microsoft.com/blog/AzureGovernanceandManagementBlog/azure-governance--management--microsoft-ignite-2026/4571751",
+  "status": "USED",
+  "ogImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTcxNzUxLXRZT2VQRQ?revision=10",
+  "bytes": 1833041
+ },
+ {
+  "id": "475f1dbee8",
+  "article": "https://techcommunity.microsoft.com/blog/copilot-studio-blog/how-to-manage-costs-for-copilot-studio-agents/4576413",
+  "status": "USED",
+  "ogImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc2NDEzLUlKVHVkbg?revision=6",
+  "bytes": 1783460
+ },
+ {
+  "id": "fc1fe5cb80",
+  "article": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/ARTEX-featured.png",
+  "bytes": 372473
+ },
+ {
+  "id": "e382d02a8a",
+  "article": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/11/Health-Radiology-Center-of-care.jpg",
+  "bytes": 1424420
+ },
+ {
+  "id": "17e5f57c8a",
+  "article": "https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867",
+  "status": "USED",
+  "ogImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTczODY3LVUzZ0R0Tg?revision=17",
+  "bytes": 772661
+ },
+ {
+  "id": "5898292752",
+  "article": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-and-manage-business-processes-with-microsoft-copilot-studio/",
+  "status": "USED",
+  "ogImage": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/wp-content/uploads/2026/11/MCS_Link-prev.jpg",
+  "bytes": 456384
+ },
+ {
+  "id": "29625c09fa",
+  "article": "https://techcommunity.microsoft.com/blog/publicsectorblog/microsoft-365-gcc-achieves-fedramp-class-d-certification/4576386",
+  "status": "USED",
+  "ogImage": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00NTc2Mzg2LVNnSlQ0dQ?revision=4",
+  "bytes": 616765
+ }
+]
