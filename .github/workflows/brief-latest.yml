@@ -34,8 +34,19 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Set up Python for typesetting
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install typesetting dependency
+        run: pip install beautifulsoup4
+
       - name: Rebuild issues manifest, This week and edition previews
         run: npm run build:issues && npm run build:latest
+
+      - name: Typeset regenerated pages (FH88)
+        run: npm run typeset:latest
 
       - name: Staleness check
         run: npm run check:staleness

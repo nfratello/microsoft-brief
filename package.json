@@ -1,12 +1,13 @@
 {
   "name": "microsoft-brief",
   "private": true,
-  "description": "Static site scripts for The Microsoft Brief (P39: automated 'This week' rebuild; P41: tools/ checks).",
+  "description": "Static site scripts for The Microsoft Brief (P39: automated 'This week' rebuild; P41: tools/ checks; FH88: typesetting).",
   "scripts": {
     "build:issues": "node scripts/build-issues-manifest.js",
     "build:latest": "node scripts/build-brief-latest.js",
     "check:staleness": "node scripts/check-staleness.js",
-    "rebuild": "npm run build:issues && npm run build:latest && npm run check:staleness",
+    "typeset:latest": "python3 tools/typeset.py issues/index.html brief/latest/index.html preview/*.html */latest/index.html",
+    "rebuild": "npm run build:issues && npm run build:latest && npm run typeset:latest && npm run check:staleness",
     "check-all": "node tools/check-all.js",
     "deploy": "node tools/deploy.js"
   },
