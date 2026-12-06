@@ -39,12 +39,18 @@ footer .fw-bar button.aka.done{color:#6ee7a8}
 @media (min-width:1960px){.gh .gnav .fw-bar{position:fixed;top:30px;right:48px;transform:translateY(-50%);margin:0;z-index:201}}
 .gh .gmenu nav .fw-bar{display:flex;width:100%;padding-block:10px 12px;margin-block-end:4px;border-block-end:1px solid #e5e7eb}
 footer .fw-bar{display:flex;margin-block-start:14px}
+@media (max-width:600px){footer .fw-bar,.fw-credit .fw-bar{flex-wrap:wrap;white-space:normal;row-gap:6px}}
 @media (max-width:760px){.gh .gnav .fw-bar{display:none}}
 @media print{.fw-bar{display:none}}
 
 /* ---- 1. Shared top bar (v0.5 unified header, Design standards v1.2) ----- */
-html{scroll-padding-top:112px}
-[id]{scroll-margin-top:112px}
+/* FH94: scroll-margin-top alone does the job (measured --stick-top + 16px,
+   set at runtime by share-line.js); scroll-padding-top used to also be set
+   here to the same number, and browsers add scroll-padding-top (on html) to
+   scroll-margin-top (on the target) when landing on an anchor, so the two
+   together silently doubled the offset and made every jump land short
+   (the reported "lands one screen too high" bug). Keep only the one. */
+[id]{scroll-margin-top:calc(var(--stick-top,112px) + 16px)}
 .gh{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid #e0e0e0}
 .ghr{display:flex;align-items:center;height:60px;padding-inline:var(--page-pad);max-width:var(--page-max);margin:0 auto}
 .gh .site,.gh .mswm{white-space:nowrap}

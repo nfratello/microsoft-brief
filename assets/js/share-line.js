@@ -1,7 +1,7 @@
 /* Frontier with Microsoft — share line (Design standards v1.8)
-   Wires every ".fw-bar button.aka" copy-link button. Loaded from one shared
-   location per repo so the copy-to-clipboard logic only has to be maintained
-   in one place. */
+   Wires every ".fw-bar button.aka" copy-link button, on both nfratello.github.io
+   and nfratello.github.io/microsoft-brief/*. Loaded from one shared location so
+   the copy-to-clipboard logic only has to be maintained in one place. */
 (function () {
   var CHECK_SVG = '<svg class="akl-i" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 
@@ -9,7 +9,29 @@
     if (navigator.clipboard && window.isSecureContext) {
       return navigator.clipboard.writeText(text);
     }
-    return Promise.reject(new Error('clipboard unavailable'));
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy') ? resolve() : reject(new Error('copy command failed'));
+      } catch (e) {
+        reject(e);
+      }
+      document.body.removeChild(ta);
+    });
+  }
+
+  function selectButtonText(btn) {
+    var range = document.createRange();
+    range.selectNodeContents(btn);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
   }
 
   function wire(btn) {
@@ -38,12 +60,11 @@
             if (label) label.textContent = original;
             var cur = btn.querySelector('svg.akl-i');
             if (cur && originalIcon) cur.outerHTML = originalIcon;
-          }, 2000);
+          }, 1600);
         },
         function () {
-          // Clipboard missing/blocked/rejected: fall back to a prompt so the
-          // user can copy the link manually (Design standards v2.1 — Step 2).
-          window.prompt('Copy this link', url);
+          // Clipboard blocked: select the text so the user can copy manually.
+          selectButtonText(btn);
         }
       );
     }
@@ -52,7 +73,7 @@
   }
 
   function init() {
-    document.querySelectorAll('.fw-bar button.aka').forEach(wire);
+    document.querySelectorAll('button.aka').forEach(wire);
   }
 
   if (document.readyState === 'loading') {
@@ -247,4 +268,118 @@
   } else {
     init();
   }
+})();
+
+/* FH94 — measured sticky-header height, site-wide.
+   Every Becoming Frontier page shares one sticky `header.gh` (logo row, and
+   on pages that have one, the section row inside the same sticky block).
+   Measure its real rendered height — never guess a px number — and publish
+   it as --stick-top so any page's CSS can set
+   scroll-margin-top:calc(var(--stick-top) + 16px) and get a correct gap at
+   every width, including the Hub's own hamburger-menu breakpoint. Re-measures
+   on load, resize and whenever the header's own size changes (menu open/close,
+   font swap). */
+(function () {
+  function measure() {
+    var gh = document.querySelector('header.gh');
+    var h = gh ? Math.ceil(gh.getBoundingClientRect().height) : 68;
+    document.documentElement.style.setProperty('--stick-top', h + 'px');
+    return h;
+  }
+  measure();
+  window.addEventListener('resize', measure);
+  window.addEventListener('load', measure);
+  if (window.ResizeObserver) {
+    var gh = document.querySelector('header.gh');
+    if (gh) new ResizeObserver(measure).observe(gh);
+  }
+  window.__fhMeasureStickTop = measure;
+})();
+
+/* FH94 — landing position on every click.
+   Images above the fold (and in storyboards) can still shift layout slightly
+   as late assets settle, so after the browser's own hash jump, re-run the
+   landing once more with a freshly *measured* header height (not just the
+   CSS scroll-margin-top, which can lag a frame behind on first paint) once
+   fonts and the load event have both finished. Runs on initial load with a
+   hash and on every hashchange; keeps the address bar as
+   location-without-hash + hash (callers that already do pushState are
+   unaffected — this only re-aims the viewport). */
+(function () {
+  function landTarget() {
+    var id = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+    if (!id) return;
+    var el;
+    try { el = document.getElementById(id); } catch (e) { el = null; }
+    if (!el) return;
+    if (window.__fhMeasureStickTop) window.__fhMeasureStickTop();
+    // scrollIntoView honors the element's own (possibly per-element, as on
+    // the Hub grid) CSS scroll-margin-top, so it lands correctly whether the
+    // target uses the generic calc(var(--stick-top) + 16px) rule or a more
+    // specific inline override.
+    el.scrollIntoView({ block: 'start' });
+  }
+
+  function settleAndLand() {
+    var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+    var loaded = new Promise(function (resolve) {
+      if (document.readyState === 'complete') resolve();
+      else window.addEventListener('load', resolve, { once: true });
+    });
+    Promise.all([fontsReady, loaded]).then(function () {
+      // One more frame so any late image reflow has applied before we land.
+      requestAnimationFrame(function () { requestAnimationFrame(landTarget); });
+    });
+  }
+
+  if (location.hash) settleAndLand();
+  window.addEventListener('hashchange', settleAndLand);
+})();
+
+/* FH94 — compact outcome-card share menu (Hub grid only).
+   Each card has one round "Share" button (.shbtn) that opens a small menu
+   (.shmenu) with Copy link / Copy text / Share on LinkedIn. The Copy link and
+   Copy text items are plain .copybtn buttons, so the page's own copybtn
+   handler (document.querySelectorAll('.copybtn')) still wires them — this
+   script only owns open/close. */
+(function () {
+  function closeAll(except) {
+    document.querySelectorAll('.shmenu').forEach(function (m) {
+      if (m === except) return;
+      m.hidden = true;
+      var btn = m.parentElement && m.parentElement.querySelector('.shbtn');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.shbtn') : null;
+    if (btn) {
+      var wrap = btn.parentElement;
+      var menu = wrap && wrap.querySelector('.shmenu');
+      if (!menu) return;
+      var willOpen = menu.hidden;
+      closeAll(willOpen ? menu : null);
+      menu.hidden = !willOpen;
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+      e.stopPropagation();
+      return;
+    }
+    if (!(e.target.closest && e.target.closest('.shmenu'))) closeAll(null);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeAll(null);
+  });
+
+  // A click inside the menu (Copy link/text or Share on LinkedIn) closes it
+  // after the action runs, without letting the click bubble to the card's
+  // own stretched link.
+  document.addEventListener('click', function (e) {
+    var item = e.target.closest ? e.target.closest('.shmenu button,.shmenu a') : null;
+    if (item) {
+      e.stopPropagation();
+      setTimeout(function () { closeAll(null); }, 1200);
+    }
+  });
 })();
