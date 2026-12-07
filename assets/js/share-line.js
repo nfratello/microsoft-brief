@@ -48,6 +48,7 @@
     if (restingWidth) btn.style.minInlineSize = restingWidth + 'px';
 
     function activate() {
+      if (window.FHAnalytics) window.FHAnalytics.track('aka_link_click');
       copyText(url).then(
         function () {
           btn.classList.add('done');
