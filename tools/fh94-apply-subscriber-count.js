@@ -1,13 +1,14 @@
-// FH94 step 4c: reads assets/data/subscribers.json (the single source of truth for the
-// LinkedIn subscriber count) and writes the rounded-down-to-the-nearest-hundred "Join N+ readers"
-// text into every page that shows it. Re-run this after editing subscribers.json by hand.
+// FH94 step 4c (rounding rule updated FH102): reads assets/data/subscribers.json (the single
+// source of truth for the LinkedIn subscriber count) and writes the rounded-down-to-the-nearest-500
+// "Join N+ readers" text into every page that shows it. Re-run this after editing subscribers.json
+// by hand. FH102 design-standards.md rule 44: round down to the nearest 500, shown as "N+".
 const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
 const dataPath = path.join(root, 'assets', 'data', 'subscribers.json');
 const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
-const rounded = Math.floor(data.linkedin_subscribers / 100) * 100;
+const rounded = Math.floor(data.linkedin_subscribers / 500) * 500;
 const readersText = `Join <b>${rounded.toLocaleString('en-US')}+</b> readers`;
 
 const targets = [
