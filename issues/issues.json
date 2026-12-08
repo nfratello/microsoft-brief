@@ -16,7 +16,7 @@
   "rt": "",
   "get": "../telecom-media/#subscribe",
   "img": "th-telecom-media-005.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -29,12 +29,14 @@
    "Agents can now work across your ERP"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For telecom and media leaders: an agent that answers customer requests from team inboxes, customers who buy and track orders through an agent, and agents in your purchasing."
  },
  {
   "url": "2026-12-09-state-local-edu-005.html",
   "title": "A service agent for resident and student requests",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-12-09",
   "nice": "Dec 9, 2026",
   "label": "Issue No. 5",
@@ -48,7 +50,7 @@
   "rt": "",
   "get": "../state-local-edu/#subscribe",
   "img": "th-state-local-edu-005.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -61,7 +63,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For state, local and education leaders: an agent that answers and tracks resident and student requests, agents for finance and purchasing data, and ordering through an agent."
  },
  {
   "url": "2026-12-09-retail-005.html",
@@ -80,7 +84,7 @@
   "rt": "",
   "get": "../retail/#subscribe",
   "img": "th-retail-005.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -93,7 +97,9 @@
    "A service agent for every employee"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For retail and consumer goods leaders: shoppers who find, buy and track orders through an agent, agents in your ERP and supplier email, and a service agent for customer requests."
  },
  {
   "url": "2026-12-09-professional-services-005.html",
@@ -125,7 +131,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For professional services leaders: an agent that answers and tracks client requests, agents that work with your finance and project data, and three new Project Operations agents."
  },
  {
   "url": "2026-12-09-manufacturing-005.html",
@@ -144,7 +152,7 @@
   "rt": "",
   "get": "../manufacturing/#subscribe",
   "img": "th-manufacturing-005.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -157,7 +165,9 @@
    "A service agent for every employee"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For manufacturing leaders: agents that work across your ERP and supplier email, dealers who check stock and order through an agent, and a service agent for warranty and parts requests."
  },
  {
   "url": "2026-12-09-hospitality-005.html",
@@ -189,7 +199,9 @@
    "Agents can now work across your ERP"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For hotel, airline and cruise leaders: an agent that answers guest and group requests in Outlook and Teams, guests buying through an agent, and agents in your purchasing."
  },
  {
   "url": "2026-12-09-high-tech-005.html",
@@ -208,7 +220,7 @@
   "rt": "",
   "get": "../high-tech/#subscribe",
   "img": "th-high-tech-005.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -221,7 +233,9 @@
    "A service agent for every employee"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For tech leaders: an open standard that connects agents to ERP data, checkout through an agent on any channel, and a service agent for customer success teams."
  },
  {
   "url": "2026-12-09-healthcare-005.html",
@@ -240,7 +254,7 @@
   "rt": "",
   "get": "../healthcare/#subscribe",
   "img": "th-healthcare-005.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -253,7 +267,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For healthcare leaders: an agent that answers and tracks requests in Outlook and Teams, agents that work across ERP and supplier email, and buying through an agent."
  },
  {
   "url": "2026-12-09-financial-services-005.html",
@@ -285,7 +301,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For financial services leaders: an agent that triages client requests with manager oversight, agents that work with ERP data inside your controls, and buying through an agent."
  },
  {
   "url": "2026-12-09-federal-005.html",
@@ -304,7 +322,7 @@
   "rt": "",
   "get": "../federal/#subscribe",
   "img": "th-federal-005.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -317,7 +335,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For federal leaders: an agent that answers and tracks requests in Outlook and Teams, agents that work with ERP data through an open standard, and buying through an agent."
  },
  {
   "url": "2026-12-09-energy-005.html",
@@ -336,7 +356,7 @@
   "rt": "",
   "get": "../energy/#subscribe",
   "img": "th-energy-005.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -349,7 +369,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For energy and utility leaders: agents that work across your ERP and supplier email, a service agent for customer and contractor requests, and ordering through an agent."
  },
  {
   "url": "2026-12-09-defense-005.html",
@@ -368,7 +390,7 @@
   "rt": "",
   "get": "../defense/#subscribe",
   "img": "th-defense-005.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -381,7 +403,9 @@
    "Customers can buy through an agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "For defense industry leaders: agents that work across your ERP and supplier email, a service agent for program requests, and parts ordering through an agent."
  },
  {
   "url": "2026-12-09-all-industries-005.html",
@@ -413,7 +437,9 @@
    "A service agent for every employee"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "Three updates that apply to every business this week: agents that work inside your ERP, a new way for customers to buy, and a service agent in the tools everyone already uses."
  },
  {
   "url": "2026-12-09-executive-004.html",
@@ -445,7 +471,9 @@
    "Give every employee a service agent"
   ],
   "cta": "Read the 90-second brief",
-  "first": false
+  "first": false,
+  "week": "Week of December 7, 2026",
+  "lede": "Four decisions for leaders this week"
  },
  {
   "url": "2026-12-01-telecom-media-004.html",
@@ -473,7 +501,7 @@
   "rt": "3½ min read",
   "get": "../telecom-media/#subscribe",
   "img": "th-telecom-media-004.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -486,12 +514,14 @@
    "Attackers now use AI agents; defenses must keep pace"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For telecom and media leaders, this week brings customer service skills into Copilot, a guide to predictable agent spend, and new research on attackers using AI agents."
  },
  {
   "url": "2026-12-01-state-local-edu-004.html",
   "title": "A new Copilot home, sturdier low-code, and GCC certification",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-12-01",
   "nice": "Dec 1, 2026",
   "label": "Issue No. 4",
@@ -513,7 +543,7 @@
   "rt": "3½ min read",
   "get": "../state-local-edu/#subscribe",
   "img": "th-state-local-edu-004.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -526,7 +556,9 @@
    "More agencies can now consider Microsoft 365 GCC"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For state, local and education leaders, this week brings one place in Copilot to chat, delegate and build, more reliable low-code apps, and a new certification for Microsoft 365 GCC."
  },
  {
   "url": "2026-12-01-retail-004.html",
@@ -553,7 +585,7 @@
   "rt": "3 min read",
   "get": "../retail/#subscribe",
   "img": "th-retail-004.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -566,7 +598,9 @@
    "Email defenses now protect AI agents, not just people"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For retail and consumer goods leaders, this week brings sales and service skills into Copilot, a guide to predictable agent spend, and email defenses built for AI agents."
  },
  {
   "url": "2026-12-01-professional-services-004.html",
@@ -605,7 +639,9 @@
    "Keep agent spending predictable as usage grows"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For professional services leaders, this week brings accounting skills to Copilot in Excel, one place to chat and delegate work, and a guide to predictable agent spend."
  },
  {
   "url": "2026-12-01-manufacturing-004.html",
@@ -633,7 +669,7 @@
   "rt": "3 min read",
   "get": "../manufacturing/#subscribe",
   "img": "th-manufacturing-004.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -646,7 +682,9 @@
    "AI that learns from failed experiments speeds up research"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For manufacturing leaders, this week brings ERP and supplier skills into Copilot, sturdier low-code apps for the plant, and AI that learns from failed experiments."
  },
  {
   "url": "2026-12-01-hospitality-004.html",
@@ -687,7 +725,9 @@
    "Email defenses now protect AI agents, not just people"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For hotel, airline and cruise leaders, this week brings sales and service skills into Copilot, tools to catch agent failures early, and email defenses for AI agents."
  },
  {
   "url": "2026-12-01-high-tech-004.html",
@@ -714,7 +754,7 @@
   "rt": "3 min read",
   "get": "../high-tech/#subscribe",
   "img": "th-high-tech-004.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -727,7 +767,9 @@
    "Let AI agents work in Azure inside your guardrails"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For tech leaders, this week brings your own app components into Copilot, tools to measure agent quality, and Azure guardrails for AI agents."
  },
  {
   "url": "2026-12-01-healthcare-004.html",
@@ -753,7 +795,7 @@
   "rt": "3 min read",
   "get": "../healthcare/#subscribe",
   "img": "th-healthcare-004.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -766,7 +808,9 @@
    "AI that learns from failed experiments speeds up research"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For healthcare leaders, this week brings one place in Copilot to chat, delegate and build, AI that gives radiologists time back, and research that learns from failure."
  },
  {
   "url": "2026-12-01-financial-services-004.html",
@@ -807,7 +851,9 @@
    "Attackers now use AI agents; defenses must keep pace"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For financial services leaders, this week brings accounting skills to Copilot in Excel, agents that run whole business processes, and new research on attackers using AI agents."
  },
  {
   "url": "2026-12-01-federal-004.html",
@@ -834,7 +880,7 @@
   "rt": "3 min read",
   "get": "../federal/#subscribe",
   "img": "th-federal-004.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -847,7 +893,9 @@
    "Let AI agents work in Azure inside your guardrails"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For federal leaders, this week brings a guide to predictable agent spend, FedRAMP Class D for Microsoft 365 GCC, and Azure guardrails that apply to AI agents."
  },
  {
   "url": "2026-12-01-energy-004.html",
@@ -874,7 +922,7 @@
   "rt": "3½ min read",
   "get": "../energy/#subscribe",
   "img": "th-energy-004.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -887,7 +935,9 @@
    "Attackers now use AI agents; defenses must keep pace"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For energy and utility leaders, this week brings one place in Copilot to chat, delegate and build, AI that learns from failed experiments, and guidance on AI-driven attacks."
  },
  {
   "url": "2026-12-01-defense-004.html",
@@ -913,7 +963,7 @@
   "rt": "3 min read",
   "get": "../defense/#subscribe",
   "img": "th-defense-004.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -926,7 +976,9 @@
    "Attackers now use AI agents; defenses must keep pace"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "For defense industry leaders, this week brings a guide to predictable agent spend, clarity on GCC and GCC High, and threat research on attackers using AI agents."
  },
  {
   "url": "2026-12-01-all-industries-004.html",
@@ -967,7 +1019,9 @@
    "Email defenses now protect AI agents, not just people"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "This week Copilot in Excel learns accounting tasks, Microsoft shows how to keep agent spend predictable, and email defenses start protecting AI agents."
  },
  {
   "url": "2026-12-01-executive-003.html",
@@ -1004,7 +1058,9 @@
    "Measure agent quality before every release"
   ],
   "cta": "Read the 90-second brief",
-  "first": false
+  "first": false,
+  "week": "Week of November 30, 2026",
+  "lede": "Month-end with Copilot, agent budgets, faster defense"
  },
  {
   "url": "2026-11-24-telecom-media-003.html",
@@ -1031,7 +1087,7 @@
   "rt": "3 min read",
   "get": "../telecom-media/#subscribe",
   "img": "th-telecom-media-003.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -1044,12 +1100,14 @@
    "One view of every agent, model and tool"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For telecom and media leaders, this week's news covers a more personal Copilot, a guided CRM move and governance for agent fleets."
  },
  {
   "url": "2026-11-24-state-local-edu-003.html",
   "title": "Tutoring-mode Copilot for students and faster Copilot for government",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-11-24",
   "nice": "Nov 24, 2026",
   "label": "Issue No. 3",
@@ -1069,7 +1127,7 @@
   "rt": "3½ min read",
   "get": "../state-local-edu/#subscribe",
   "img": "th-state-local-edu-003.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -1082,7 +1140,9 @@
    "Measure AI by return, not by usage"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For public sector leaders, this week's news brings a student-safe Copilot setting, faster Copilot in government clouds and a way to measure AI return."
  },
  {
   "url": "2026-11-24-retail-003.html",
@@ -1108,7 +1168,7 @@
   "rt": "3 min read",
   "get": "../retail/#subscribe",
   "img": "th-retail-003.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -1121,7 +1181,9 @@
    "Measure AI by return, not by usage"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For retail and consumer goods leaders, this week's news brings ERP skills for commerce and procurement and a sharper way to measure AI value."
  },
  {
   "url": "2026-11-24-professional-services-003.html",
@@ -1161,7 +1223,9 @@
    "Measure AI by return, not by usage"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For professional services leaders, this week's news brings new models, agents grounded in business apps, and a way to price AI by results."
  },
  {
   "url": "2026-11-24-manufacturing-003.html",
@@ -1188,7 +1252,7 @@
   "rt": "3½ min read",
   "get": "../manufacturing/#subscribe",
   "img": "th-manufacturing-003.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -1201,7 +1265,9 @@
    "An agent-led path off legacy ERP and CRM"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For manufacturing leaders, this week's news brings ERP data into Copilot, a guided move off legacy ERP, and new models for everyday work."
  },
  {
   "url": "2026-11-24-hospitality-003.html",
@@ -1241,7 +1307,9 @@
    "How Gulf Air tested its agents before going live"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For hospitality leaders, this week's news is about AI that knows your business and agents tested before guests ever meet them."
  },
  {
   "url": "2026-11-24-high-tech-003.html",
@@ -1267,7 +1335,7 @@
   "rt": "3 min read",
   "get": "../high-tech/#subscribe",
   "img": "th-high-tech-003.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -1280,7 +1348,9 @@
    "One view of every agent, model and tool"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For tech leaders, this week's news covers running personal agents at scale, seeing what every agent costs, and governing an agent fleet."
  },
  {
   "url": "2026-11-24-healthcare-003.html",
@@ -1306,7 +1376,7 @@
   "rt": "3 min read",
   "get": "../healthcare/#subscribe",
   "img": "th-healthcare-003.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -1319,7 +1389,9 @@
    "Measure AI by return, not by usage"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For healthcare leaders, this week's news brings ambient documentation to more nurses and business data into Copilot with permissions intact."
  },
  {
   "url": "2026-11-24-financial-services-003.html",
@@ -1358,7 +1430,9 @@
    "One view of every agent, model and tool"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For financial services leaders, this week's news brings new models to Copilot and the cost and governance controls regulated firms need for agents."
  },
  {
   "url": "2026-11-24-federal-003.html",
@@ -1385,7 +1459,7 @@
   "rt": "3 min read",
   "get": "../federal/#subscribe",
   "img": "th-federal-003.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -1398,7 +1472,9 @@
    "One view of every agent, model and tool"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For federal leaders, this week's news brings faster Copilot in government clouds, identity for personal agents and governance for agent fleets."
  },
  {
   "url": "2026-11-24-energy-003.html",
@@ -1426,7 +1502,7 @@
   "rt": "3 min read",
   "get": "../energy/#subscribe",
   "img": "th-energy-003.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -1439,7 +1515,9 @@
    "One view of every agent, model and tool"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For energy leaders, this week's news brings operational apps into Copilot for shift handovers and governance for growing agent fleets."
  },
  {
   "url": "2026-11-24-defense-003.html",
@@ -1465,7 +1543,7 @@
   "rt": "3 min read",
   "get": "../defense/#subscribe",
   "img": "th-defense-003.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -1478,7 +1556,9 @@
    "Measure AI by return, not by usage"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "For defense industry leaders, this week's news covers Copilot progress in GCC High and DoD and the controls needed to govern agents and their costs."
  },
  {
   "url": "2026-11-24-all-industries-003.html",
@@ -1518,7 +1598,9 @@
    "See what every agent costs, and cap it"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "This week Copilot gets a memory, reaches into your business apps, and Microsoft shows how to see and cap what every agent costs."
  },
  {
   "url": "2026-11-24-executive-002.html",
@@ -1555,7 +1637,9 @@
    "See what every agent costs, and set a ceiling"
   ],
   "cta": "Read the 90-second brief",
-  "first": false
+  "first": false,
+  "week": "Week of November 23, 2026",
+  "lede": "Measure AI by return, manage agents, cap their cost"
  },
  {
   "url": "2026-11-18-telecom-media-002.html",
@@ -1583,7 +1667,7 @@
   "rt": "3½ min read",
   "get": "../telecom-media/#subscribe",
   "img": "em-telecom-media-hero-002.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -1596,12 +1680,14 @@
    "500 AI projects in, here is what works"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For telecom and media companies, this week brings an AI network operations story from KT and a court ruling that matters to every newsroom."
  },
  {
   "url": "2026-11-18-state-local-edu-002.html",
   "title": "A new classroom hub, a university deal and Cowork for government",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-11-18",
   "nice": "Nov 18, 2026",
   "label": "Issue No. 2",
@@ -1623,7 +1709,7 @@
   "rt": "3 min read",
   "get": "../state-local-edu/#subscribe",
   "img": "em-state-local-edu-hero-002.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -1636,7 +1722,9 @@
    "Copilot Cowork goes live in GCC"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For state and local government and education, this week brings a new teaching platform, a five-year university partnership, and Copilot Cowork inside the GCC boundary."
  },
  {
   "url": "2026-11-18-retail-002.html",
@@ -1663,7 +1751,7 @@
   "rt": "3 min read",
   "get": "../retail/#subscribe",
   "img": "em-retail-hero-002.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -1676,7 +1764,9 @@
    "Frontier Firms see 4x returns on AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For retailers and consumer goods companies, this week's news covers AI in production and supply chains, and new data on what AI costs and returns."
  },
  {
   "url": "2026-11-18-professional-services-002.html",
@@ -1715,7 +1805,9 @@
    "Same AI work, very different monthly bills"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For law, accounting and consulting firms, this week's news is about grounding AI in your own expertise and in trusted third-party data, and keeping costs in check."
  },
  {
   "url": "2026-11-18-manufacturing-002.html",
@@ -1742,7 +1834,7 @@
   "rt": "3½ min read",
   "get": "../manufacturing/#subscribe",
   "img": "em-manufacturing-hero-002.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -1755,7 +1847,9 @@
    "Frontier Firms see 4x returns on AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For manufacturers, this week's news shows AI moving into R&D and plant operations, with Microsoft engineers working side by side with customer teams."
  },
  {
   "url": "2026-11-18-hospitality-002.html",
@@ -1795,7 +1889,9 @@
    "Turning AI on is the start, not the finish"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For hotels, airlines and travel firms, this week's news is about getting real value from AI: who is scaling it, what it costs, and how to make it stick with staff."
  },
  {
   "url": "2026-11-18-high-tech-002.html",
@@ -1822,7 +1918,7 @@
   "rt": "3½ min read",
   "get": "../high-tech/#subscribe",
   "img": "em-high-tech-hero-002.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -1835,7 +1931,9 @@
    "Same AI work, very different monthly bills"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For software and tech companies, this week's news spans the chips under Azure, giving agents their own PCs, and hard numbers on what AI tools cost to run."
  },
  {
   "url": "2026-11-18-healthcare-002.html",
@@ -1862,7 +1960,7 @@
   "rt": "3 min read",
   "get": "../healthcare/#subscribe",
   "img": "em-healthcare-hero-002.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -1875,7 +1973,9 @@
    "Dragon Copilot can now search your work files"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For health systems, this week's news is about AI in the operational core: patient safety reviews, a five-year academic medical center partnership, and work context inside Dragon Copilot."
  },
  {
   "url": "2026-11-18-financial-services-002.html",
@@ -1915,7 +2015,9 @@
    "Frontier Firms see 4x returns on AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For banks, insurers and capital markets firms, this week's news shows AI moving into governed production, with trusted data and people in charge of the decisions."
  },
  {
   "url": "2026-11-18-federal-002.html",
@@ -1942,7 +2044,7 @@
   "rt": "3 min read",
   "get": "../federal/#subscribe",
   "img": "em-federal-hero-002.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -1955,7 +2057,9 @@
    "Patch faster as AI finds more flaws"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For federal civilian agencies, this week's news shows employees building mission tools themselves, and agentic AI arriving inside the government cloud boundary."
  },
  {
   "url": "2026-11-18-energy-002.html",
@@ -1981,7 +2085,7 @@
   "rt": "3 min read",
   "get": "../energy/#subscribe",
   "img": "th-energy-002.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -1994,7 +2098,9 @@
    "Same AI work, very different monthly bills"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For energy companies, this week's news includes a new AI model for carbon removal and fresh data on how leading firms get value from AI."
  },
  {
   "url": "2026-11-18-defense-002.html",
@@ -2021,7 +2127,7 @@
   "rt": "3 min read",
   "get": "../defense/#subscribe",
   "img": "em-defense-hero-002.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -2034,7 +2140,9 @@
    "Copilot Cowork goes live in GCC"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For aerospace and defense organizations, this week's news is about running cloud and AI where connectivity is limited, and keeping systems current as threats speed up."
  },
  {
   "url": "2026-11-17-telecom-media-ignite-recap.html",
@@ -2062,7 +2170,7 @@
   "rt": "3½ min read",
   "get": "../telecom-media/#subscribe",
   "img": "th-telecom-media-ignite.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -2075,12 +2183,14 @@
    "Copilot becomes the place work gets done"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For carriers, media and gaming companies, Ignite brought AI to the contact center, the sales floor and the network operations team."
  },
  {
   "url": "2026-11-17-state-local-edu-ignite-recap.html",
   "title": "Ignite 2026 recap: what it means for public sector",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-11-17",
   "nice": "Nov 17, 2026",
   "label": "Issue No. 0",
@@ -2102,7 +2212,7 @@
   "rt": "3½ min read",
   "get": "../state-local-edu/#subscribe",
   "img": "th-state-local-edu-ignite.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -2115,7 +2225,9 @@
    "Microsoft Perception is generally available"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For state and local government and education, Ignite paired more capable AI with the governance and security public institutions need."
  },
  {
   "url": "2026-11-17-retail-ignite-recap.html",
@@ -2143,7 +2255,7 @@
   "rt": "3½ min read",
   "get": "../retail/#subscribe",
   "img": "th-retail-ignite.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -2156,7 +2268,9 @@
    "Copilot becomes the place work gets done"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For retailers and consumer brands, Ignite brought customer data, service and sales into Copilot, ahead of the busiest season."
  },
  {
   "url": "2026-11-17-professional-services-ignite-recap.html",
@@ -2196,7 +2310,9 @@
    "Agent 365: FinOps for AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For consulting, legal, accounting and engineering firms, Ignite made Copilot the place client work gets done, and showed how to measure what AI returns."
  },
  {
   "url": "2026-11-17-manufacturing-ignite-recap.html",
@@ -2224,7 +2340,7 @@
   "rt": "3½ min read",
   "get": "../manufacturing/#subscribe",
   "img": "th-manufacturing-ignite.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -2237,7 +2353,9 @@
    "Copilot becomes the place work gets done"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For manufacturers, Ignite put ERP, the shop floor and the supply chain inside Copilot and Excel, with agents that can carry work from quote to purchase order."
  },
  {
   "url": "2026-11-17-hospitality-ignite-recap.html",
@@ -2277,7 +2395,9 @@
    "Agent 365: FinOps for AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For airlines, hotels and cruise lines, Ignite was about putting AI where guests and crews already are: the contact center, the front desk and the sales team."
  },
  {
   "url": "2026-11-17-high-tech-ignite-recap.html",
@@ -2305,7 +2425,7 @@
   "rt": "3½ min read",
   "get": "../high-tech/#subscribe",
   "img": "th-high-tech-ignite.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -2318,7 +2438,9 @@
    "Copilotforce: Salesforce in Copilot, Teams and Fabric"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For software and tech companies, Ignite was a builder's event: new models, agents that improve in production, and Copilot Code for everyone."
  },
  {
   "url": "2026-11-17-healthcare-ignite-recap.html",
@@ -2345,7 +2467,7 @@
   "rt": "3½ min read",
   "get": "../healthcare/#subscribe",
   "img": "th-healthcare-ignite.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -2358,7 +2480,9 @@
    "Microsoft Perception is generally available"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For health and life sciences organizations, Ignite focused on giving clinicians and staff time back, with governance and security built in."
  },
  {
   "url": "2026-11-17-financial-services-ignite-recap.html",
@@ -2398,7 +2522,9 @@
    "Microsoft Perception is generally available"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For banks, insurers and capital markets firms, Ignite paired new AI for advisors and sellers with the governance regulators expect."
  },
  {
   "url": "2026-11-17-federal-ignite-recap.html",
@@ -2425,7 +2551,7 @@
   "rt": "3 min read",
   "get": "../federal/#subscribe",
   "img": "th-federal-ignite.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -2438,7 +2564,9 @@
    "Microsoft IQ and better agents"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For federal agencies, Ignite emphasized governance, security and cost control as AI takes on more mission work."
  },
  {
   "url": "2026-11-17-energy-ignite-recap.html",
@@ -2465,7 +2593,7 @@
   "rt": "3½ min read",
   "get": "../energy/#subscribe",
   "img": "th-energy-ignite.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -2478,7 +2606,9 @@
    "Copilot becomes the place work gets done"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For oil and gas, power and utilities, Ignite connected field operations, finance and projects to Copilot, with tighter control of AI spend."
  },
  {
   "url": "2026-11-17-defense-ignite-recap.html",
@@ -2505,7 +2635,7 @@
   "rt": "3½ min read",
   "get": "../defense/#subscribe",
   "img": "th-defense-ignite.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -2518,7 +2648,9 @@
    "Dynamics 365 in Copilot"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "For defense companies, Ignite focused on securing AI agents and modernizing engineering and operations systems."
  },
  {
   "url": "2026-11-17-ignite-recap.html",
@@ -2559,7 +2691,9 @@
    "Copilotforce: Salesforce in Copilot, Teams and Fabric"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 16, 2026",
+  "lede": "The short version: Copilot becomes the place work gets done, Microsoft IQ gives AI your business context, and Agent 365 helps you govern AI and see what it delivers."
  },
  {
   "url": "2026-11-09-telecom-media-001.html",
@@ -2585,7 +2719,7 @@
   "rt": "3 min read",
   "get": "../telecom-media/#subscribe",
   "img": "em-telecom-media-hero.jpg",
-  "ind": "Telecom, Media & Gaming",
+  "ind": "Telecom & Media",
   "c": "#a21caf",
   "fi": "tv",
   "em": "📺",
@@ -2598,12 +2732,14 @@
    "AT&T scales governed AI coworkers to 100,000+ employees"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Operators and media companies are moving from AI pilots to the connective work: the networks and audience data that let AI produce real business results."
  },
  {
   "url": "2026-11-09-state-local-edu-001.html",
   "title": "Safer student AI and what the best cities do differently",
-  "edition": "State & Local Government and Education",
+  "edition": "State, Local & Education",
   "date": "2026-11-09",
   "nice": "Nov 9, 2026",
   "label": "Issue No. 1",
@@ -2624,7 +2760,7 @@
   "rt": "2½ min read",
   "get": "../state-local-edu/#subscribe",
   "img": "em-state-local-edu-hero.jpg",
-  "ind": "State, Local & Education",
+  "ind": "State, Local & Edu",
   "c": "#4f46e5",
   "fi": "building_government",
   "em": "🏛",
@@ -2637,7 +2773,9 @@
    "A Florida district runs a record K-12 Copilot rollout"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "This period brought new controls for safer student AI and fresh research showing how people-first cities are getting more out of AI."
  },
  {
   "url": "2026-11-09-retail-001.html",
@@ -2664,7 +2802,7 @@
   "rt": "2½ min read",
   "get": "../retail/#subscribe",
   "img": "em-retail-hero.jpg",
-  "ind": "Retail & Consumer Goods",
+  "ind": "Retail & CPG",
   "c": "#be185d",
   "fi": "cart",
   "em": "🛒",
@@ -2677,7 +2815,9 @@
    "Vera Bradley cuts escalations with a self-service agent"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Ahead of the holiday rush, consumer brands are connecting their data to AI and moving customer service to agents that work around the clock."
  },
  {
   "url": "2026-11-09-professional-services-001.html",
@@ -2716,7 +2856,9 @@
    "PwC brings Copilot to its global workforce"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Microsoft launched dedicated Copilot skills for lawyers and accountants this month, bringing AI built for their profession into Word and Excel."
  },
  {
   "url": "2026-11-09-manufacturing-mobility-001.html",
@@ -2744,7 +2886,7 @@
   "rt": "4 min read",
   "get": "../manufacturing/#subscribe",
   "img": "em-manufacturing-hero.jpg",
-  "ind": "Manufacturing & Mobility",
+  "ind": "Manufacturing",
   "c": "#b45309",
   "fi": "building_factory",
   "em": "🏭",
@@ -2757,7 +2899,9 @@
    "An ERP agent that spots at-risk orders before you do"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Dynamics 365 made big moves for manufacturers this week. Here's what matters."
  },
  {
   "url": "2026-11-09-hospitality-travel-001.html",
@@ -2798,7 +2942,9 @@
    "Add AI agents to your reservations center without replacing it"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "AI agents in the reservations center, the booking path and guest data"
  },
  {
   "url": "2026-11-09-high-tech-001.html",
@@ -2826,7 +2972,7 @@
   "rt": "3 min read",
   "get": "../high-tech/#subscribe",
   "img": "em-high-tech-hero.jpg",
-  "ind": "High Tech & Software",
+  "ind": "High Tech",
   "c": "#6d28d9",
   "fi": "laptop",
   "em": "💻",
@@ -2839,7 +2985,9 @@
    "An AI-first services firm practises what it sells"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "For software builders, the big change this month is that the agent engine behind Microsoft's own Copilots is now available to use in your products and dev tools."
  },
  {
   "url": "2026-11-09-healthcare-001.html",
@@ -2865,7 +3013,7 @@
   "rt": "2½ min read",
   "get": "../healthcare/#subscribe",
   "img": "em-healthcare-hero.jpg",
-  "ind": "Healthcare & Life Sciences",
+  "ind": "Healthcare",
   "c": "#0d9488",
   "fi": "heart_pulse",
   "em": "🩺",
@@ -2878,7 +3026,9 @@
    "Brown Health hands clinicians time back with ambient AI"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Healthcare AI this month moved into the clinical core, from digital patient twins in drug trials to hospitals rebuilding their data foundations on Azure."
  },
  {
   "url": "2026-11-09-financial-services-001.html",
@@ -2919,7 +3069,9 @@
    "A bank's cloud move unlocks agents and happier customers"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "For financial institutions, AI agents are moving into core operations like client onboarding and claims, with human sign-off and data control built in."
  },
  {
   "url": "2026-11-09-federal-001.html",
@@ -2946,7 +3098,7 @@
   "rt": "2½ min read",
   "get": "../federal/#subscribe",
   "img": "em-federal-hero.jpg",
-  "ind": "Federal Government",
+  "ind": "Federal",
   "c": "#9f1239",
   "fi": "flag",
   "em": "🏛",
@@ -2959,7 +3111,9 @@
    "A federal lab rolls out secure AI chat to ~17,000"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Federal clouds got the same AI model as commercial Copilot this month, plus a new managed way to isolate sensitive workloads in Azure."
  },
  {
   "url": "2026-11-09-energy-001.html",
@@ -2984,7 +3138,7 @@
   "rt": "2½ min read",
   "get": "../energy/#subscribe",
   "img": "em-energy-hero.jpg",
-  "ind": "Energy & Utilities",
+  "ind": "Energy",
   "c": "#15803d",
   "fi": "flash",
   "em": "⚡",
@@ -2997,7 +3151,9 @@
    "Nuclear permits in months, not years"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "This month, Microsoft opened up governed energy data to more analytics tools and laid out how AI can help operators prevent problems before they happen."
  },
  {
   "url": "2026-11-09-defense-001.html",
@@ -3024,7 +3180,7 @@
   "rt": "2½ min read",
   "get": "../defense/#subscribe",
   "img": "em-defense-hero.jpg",
-  "ind": "Defense Industry",
+  "ind": "Defense",
   "c": "#4d7c0f",
   "fi": "shield",
   "em": "🛡",
@@ -3037,7 +3193,9 @@
    "An AI assistant speeds aircraft maintenance"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "Microsoft finished a three-part playbook on securing and governing AI in GCC High, and launched a managed way to isolate sensitive program work."
  },
  {
   "url": "2026-11-09-hospitality-travel-001-executive.html",
@@ -3072,7 +3230,9 @@
    "See every AI agent that can reach guest data"
   ],
   "cta": "Read the 90-second brief",
-  "first": false
+  "first": false,
+  "week": "Week of November 9, 2026",
+  "lede": "AI agents in the reservations center, the booking path and guest data"
  },
  {
   "url": "2026-11-02-all-industries-week-in-review.html",
@@ -3113,7 +3273,9 @@
    "Production-ready building blocks for reliable agents"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of November 2, 2026",
+  "lede": "Agents that remember, carbon in your ERP, and tighter limits on what agents can do"
  },
  {
   "url": "2026-10-26-all-industries-week-in-review.html",
@@ -3154,7 +3316,9 @@
    "The engine behind Copilot, now yours to build on"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of October 26, 2026",
+  "lede": "Copilot closes the books, CRM opens to agents, and shadow AI comes into view"
  },
  {
   "url": "2026-10-19-all-industries-week-in-review.html",
@@ -3195,7 +3359,9 @@
    "Agents that can use any website"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of October 19, 2026",
+  "lede": "Anyone can build an app, agents get an ID badge, and Copilot reads your business data"
  },
  {
   "url": "2026-10-12-all-industries-week-in-review.html",
@@ -3236,6 +3402,8 @@
    "More AI capacity behind Copilot and Foundry"
   ],
   "cta": "Read the issue",
-  "first": false
+  "first": false,
+  "week": "Week of October 12, 2026",
+  "lede": "Copilot learns the law, an ERP Leader nod, and faster access shut-off"
  }
 ]
