@@ -11,12 +11,22 @@ on:
     paths:
       - 'issues/**'
       - 'scripts/**'
-  schedule:
-    # 06:00 America/New_York. GitHub Actions cron is UTC; 06:00 ET is
-    # 11:00 UTC during EST (Nov-Mar) and 10:00 UTC during EDT (Mar-Nov).
-    # Run both and let the staleness/no-op check make the extra run a no-op.
-    - cron: '0 11 * * *'
-    - cron: '0 10 * * *'
+  # FH119 (Dec 8, 2026): scheduled runs disabled. scripts/build-brief-latest.js
+  # still regenerates brief/latest/index.html as the old "Choose your edition"
+  # chooser template, which conflicts with the single-edition "This week's
+  # Brief" template every /<industry>/latest/ page (and brief/latest/ itself,
+  # per FH115/FH119) has used since FH115 -- and its own staleness check only
+  # recognizes the chooser template's "Week of ..." text as fresh, so every
+  # run silently reverts brief/latest/index.html back to the chooser design.
+  # The unconditional daily cron (no path filter, independent of any content
+  # change) would have reverted the FH119 publish before the Dec 9, 9:30 AM ET
+  # subscriber email send. Needs Nick: either update build-brief-latest.js's
+  # template to match the new single-edition design, or confirm the chooser
+  # revert is intentional, before re-enabling. The push trigger is left in
+  # place for issues manifest/preview regeneration; only the cron is paused.
+  # schedule:
+  #   - cron: '0 11 * * *'
+  #   - cron: '0 10 * * *'
   workflow_dispatch: {}
 
 permissions:
