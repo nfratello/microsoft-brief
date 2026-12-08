@@ -169,7 +169,7 @@
  },
  {
   "id": "26754",
-  "company": "SOCAR T\u00fcrkiye",
+  "company": "SOCAR Türkiye",
   "story": "https://www.microsoft.com/en/customers/story/26754-socar-turkiye-microsoft-copilot-studio",
   "hero": "assets/img/customers/26754-hero.jpg",
   "logo": "assets/img/customers/26754-logo.png"
@@ -292,5 +292,12 @@
   "story": "https://www.microsoft.com/en/customers/story/27675-servicenow-microsoft-copilot-studio",
   "hero": "assets/img/customers/27675-hero.jpg",
   "logo": "assets/img/customers/27675-logo.png"
+ },
+ {
+  "id": "27289",
+  "company": "Pamarco",
+  "story": "https://www.microsoft.com/en/customers/story/27289-pamarco-technologies-dynamics-365-finance",
+  "hero": "assets/img/customers/pamarco-hero.jpg",
+  "logo": null
  }
 ]
