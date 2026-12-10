@@ -182,10 +182,19 @@
       track('share_link_copy');
     }
 
-    // Brief subscribe click: LinkedIn newsletter button (Brief home) and the
-    // Coach "start the course" mailto link (Coach home).
-    if (closest(t, 'a[href*="linkedin.com/newsletters"], a[href^="mailto:"][href*="Copilot%20Coach"]')) {
+    // Brief subscribe click: LinkedIn newsletter button (Brief home, industry
+    // pages, issue pages, subscribe/preferences pages, etc. — anything the
+    // FH121 LinkedIn-CTA sweep tagged with the shared .li-cta marker class,
+    // plus the aka.ms/MicrosoftBriefNewsletter href as a belt-and-suspenders
+    // match for any hand-built button that didn't get the class) and the
+    // Coach "start the course" mailto link (Coach home) — same event name as
+    // before FH121, kept for continuity; only the LinkedIn CTA also sets the
+    // brief_cta tag.
+    var liCta = closest(t, 'a.li-cta, a[href*="aka.ms/MicrosoftBriefNewsletter"], a[href*="linkedin.com/newsletters"]');
+    var coachMailto = closest(t, 'a[href^="mailto:"][href*="Copilot%20Coach"]');
+    if (liCta || coachMailto) {
       track('brief_subscribe_click');
+      if (liCta) setTag('brief_cta', 'linkedin');
     }
   }, true);
 
